@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Data files (Heatmaps/Outputs)
+*.tif
+*.csv
+*.json
+
+# Environment/Credentials
+.env
+credentials.json
